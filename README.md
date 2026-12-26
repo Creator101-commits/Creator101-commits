@@ -1,7 +1,7 @@
 ## hey, i'm sreeharsha 
 high school junior interested in machine learning, robotics, and software engineering.  
 
-`python` · `c++` · `rust` · `cuda` · `java` · `r`
+`python` · `c++` · `java`
 
 **featured work**
 
